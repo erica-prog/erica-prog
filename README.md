@@ -4,6 +4,7 @@
 - 🌱 I studied **Master's in Data Science**.
 - 😄 I studied **Bachelor's in Science: Economics**.
 - 🔭 I’m currently working on **individual and group data projects**. 
+- 🏆 **Top 5 finalist (of 26 teams)** at the Claude × Tavily Build Day in Seattle (December 2026) with [Clarity](https://github.com/maherjames89/Clarity).
 
 - 👨‍💻 Some of my projects are pinned below. All of the projects are also listed in my main [Personal Portfolio](https://github.com/erica-prog/portfolio/blob/main/README.md).
 - 👨‍💻 Click here to view my [Website](https://erica-prog-website.com/).
@@ -12,6 +13,12 @@
 ## Projects
 
 Few projects I have worked on:
+
+<img align="left" width="300" height="200" src="assets/clarity.png"> **[🏆 Clarity: An AI Sales Rep for Small Businesses (Top 5 Finalist, Claude × Tavily Build Day Seattle)](https://github.com/maherjames89/Clarity)**
+
+Built in one day at the Claude × Tavily Build Day in Seattle (December 2026), Clarity placed in the top 5 of 26 teams. It gives one-person local businesses the help a larger company gets from a sales development rep (SDR): it tests whether a business idea can work, finds upcoming local markets and fairs where customers will be, compares nearby competitors and their prices, and drafts the first email to an event organizer, with every fact linked to its source. Claude agents use Tavily's live web research (Search, Extract, Map, Crawl and Research) behind a FastAPI backend and a React/TypeScript front end, and a grounding check removes any link the tools never actually returned. I owned the Outreach feature, which researches an organizer's published details and recent posts, then drafts a short first email with one sourced hook, a clear ask and checks to make before paying. I also built the app's first web front end from our Figma design.
+
+<br clear="left"><br>
 
 <img align="left" width="300" height="200" src="assets/ai_trends_reddit_architectural_diagram.jpg"> **[AI Discourse at Scale: Topic, Sentiment, and Community Dynamics Across Reddit](https://github.com/erica-prog/data-engineering-AI-trends-public.git)**
 
