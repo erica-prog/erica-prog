@@ -4,7 +4,6 @@
 - 🌱 I studied **Master's in Data Science**.
 - 😄 I studied **Bachelor's in Science: Economics**.
 - 🔭 I’m currently working on **individual and group data projects**. 
-- 🏆 **Top 5 finalist (of 26 teams)** at the Claude × Tavily Build Day in Seattle (December 2026) with [Clarity](https://github.com/maherjames89/Clarity).
 
 - 👨‍💻 Some of my projects are pinned below. All of the projects are also listed in my main [Personal Portfolio](https://github.com/erica-prog/portfolio/blob/main/README.md).
 - 👨‍💻 Click here to view my [Website](https://erica-prog-website.com/).
